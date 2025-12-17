@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Logs HTTP</title>
+</head>
+<body>
+    <h1>Logs des Requêtes HTTP</h1>
+    <a href="/dashboard">Retour au Dashboard</a>
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Timestamp</th>
+            <th>IP Source</th>
+            <th>Port Source</th>
+            <th>Méthode</th>
+            <th>URL</th>
+            <th>User Agent</th>
+            <th>Status Code</th>
+        </tr>
+        {% for log in logs %}
+        <tr>
+            <td>{{ log[0] }}</td>
+            <td>{{ log[1] }}</td>
+            <td>{{ log[2] }}</td>
+            <td>{{ log[3] }}</td>
+            <td>{{ log[4] }}</td>
+            <td>{{ log[5] }}</td>
+            <td>{{ log[6] }}</td>
+            <td>{{ log[9] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

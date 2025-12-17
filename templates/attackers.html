@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attaquants</title>
+</head>
+<body>
+    <h1>Liste des Attaquants</h1>
+    <a href="/dashboard">Retour au Dashboard</a>
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>IP</th>
+            <th>Score de Menace</th>
+            <th>Première Vue</th>
+            <th>Dernière Vue</th>
+        </tr>
+        {% for attacker in attackers %}
+        <tr>
+            <td>{{ attacker[0] }}</td>
+            <td>{{ attacker[1] }}</td>
+            <td>{{ attacker[2] }}</td>
+            <td>{{ attacker[3] }}</td>
+            <td>{{ attacker[4] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

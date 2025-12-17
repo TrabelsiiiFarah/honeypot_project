@@ -1,0 +1,2 @@
+echo "Flask==3.1.2
+scapy==2.6.1" > requirements.txt

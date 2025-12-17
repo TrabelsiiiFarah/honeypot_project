@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard Honeypot</title>
+</head>
+<body>
+    <h1>Dashboard de Surveillance</h1>
+    <p>Connecté en tant que: {{ username }}</p>
+    
+    <div>
+        <h2>Statistiques</h2>
+        <p>📊 Total requêtes: {{ total_req }}</p>
+        <p>🔴 Alertes rouges: {{ red_alerts }}</p>
+        <p>🌐 IPs uniques: {{ unique_ips }}</p>
+    </div>
+    
+    <nav>
+        <h3>Navigation</h3>
+        <ul>
+            <li><a href="/alerts">📢 Alertes</a></li>
+            <li><a href="/logs">📋 Logs HTTP</a></li>
+            <li><a href="/attackers">🕵️ Attaquants</a></li>
+            <li><a href="/logout">🚪 Déconnexion</a></li>
+        </ul>
+    </nav>
+</body>
+</html>
